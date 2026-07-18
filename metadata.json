@@ -1,0 +1,6 @@
+{
+  "name": "Adzo Stream",
+  "description": "A high-fidelity Netflix-style video streaming platform with a complete admin dashboard, JSON database storage, blogs, and n8n webhook integration for automated publishing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
